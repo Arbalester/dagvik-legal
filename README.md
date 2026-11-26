@@ -15,6 +15,6 @@ The repository was renamed from `stridetab-legal` to `dagvik-legal`. GitHub Page
 2. In the repository settings, open **Pages** and publish from the root of `main`.
 3. Use the resulting HTTPS URLs in `VITE_TERMS_URL` and `VITE_PRIVACY_URL` before building the extension.
 
-`privacy.html` mirrors `docs/PRIVACY.md` of the extension repository; update both together. Before publishing, replace the controller and privacy-email placeholders in `privacy.html`.
+`privacy.html` mirrors `docs/PRIVACY.md` of the extension repository; update both together. The temporary details supplied on 2026-10-08 are Dagvik App; info@dagvik.app. Verify them against the actual operator and confirm the mailbox is monitored before publishing, including the free release.
 
 The site has no JavaScript, analytics, forms or external runtime dependencies. It is fully self-contained static HTML and CSS.
