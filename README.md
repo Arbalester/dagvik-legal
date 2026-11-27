@@ -2,12 +2,12 @@
 
 Static GitHub Pages site for the Dagvik landing page, Terms of Service and Privacy Policy.
 
-- Landing page: `https://arbalester.github.io/dagvik-legal/`
-- Product preview: `https://arbalester.github.io/dagvik-legal/preview.html`
-- Privacy Policy: `https://arbalester.github.io/dagvik-legal/privacy.html`
-- Terms of Service: `https://arbalester.github.io/dagvik-legal/terms.html`
+- Landing page: `https://dagvik.com/`
+- Product preview: `https://dagvik.com/preview.html`
+- Privacy Policy: `https://dagvik.com/privacy.html`
+- Terms of Service: `https://dagvik.com/terms.html`
 
-The repository was renamed from `stridetab-legal` to `dagvik-legal`. GitHub Pages does not redirect the old project URL, so the extension's `VITE_TERMS_URL` and `VITE_PRIVACY_URL` defaults point to the new address.
+The site is served from the custom domain `dagvik.com` (see `CNAME`). GitHub Pages redirects the old `arbalester.github.io/dagvik-legal/` URLs to it, and the extension's `VITE_TERMS_URL` and `VITE_PRIVACY_URL` defaults point to `https://dagvik.com/`.
 
 ## Publish with GitHub Pages
 
@@ -15,6 +15,6 @@ The repository was renamed from `stridetab-legal` to `dagvik-legal`. GitHub Page
 2. In the repository settings, open **Pages** and publish from the root of `main`.
 3. Use the resulting HTTPS URLs in `VITE_TERMS_URL` and `VITE_PRIVACY_URL` before building the extension.
 
-`privacy.html` mirrors `docs/PRIVACY.md` of the extension repository; update both together. The temporary details supplied on 2026-10-08 are Dagvik App; info@dagvik.app. Verify them against the actual operator and confirm the mailbox is monitored before publishing, including the free release.
+`privacy.html` mirrors `docs/PRIVACY.md` of the extension repository; update both together. The temporary details supplied on 2026-10-08 are Dagvik App; support@dagvik.com. Verify them against the actual operator and confirm the mailbox is monitored before publishing, including the free release.
 
 The site has no JavaScript, analytics, forms or external runtime dependencies. It is fully self-contained static HTML and CSS.
