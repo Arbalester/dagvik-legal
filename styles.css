@@ -64,16 +64,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--mint-strong); o
   font-weight: 700;
   letter-spacing: -0.035em;
 }
+/* The Dagvik app icon, the same image as the extension and the favicon. */
 .mark {
-  display: grid;
+  display: block;
+  flex: none;
   width: 30px;
   height: 30px;
-  place-items: center;
-  color: var(--canvas);
-  background: var(--mint);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: -0.08em;
 }
 .site-nav { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 13px; }
 .site-nav a:hover, .site-footer a:hover { color: var(--mint); }

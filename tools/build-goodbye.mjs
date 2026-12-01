@@ -61,13 +61,13 @@ const renderPage = ({ id, dir = 'ltr' }) => {
     <meta name="referrer" content="strict-origin" />
     <meta name="description" content="${escapeHtml(t.lede)}" />
     <title>${escapeHtml(t.title)} — Dagvik</title>
-    <link rel="icon" href="../favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/icon32.png" />
+    <link rel="icon" href="../favicon.ico?v=2" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/icon32.png?v=2" />
     <link rel="stylesheet" href="../styles.css?v=${STYLE_VERSION}" />
   </head>
   <body>
     <a class="skip-link" href="#main">${escapeHtml(t.skip)}</a>
-    <header class="site-header"><a class="wordmark" href="../index.html" aria-label="Dagvik"><span class="mark">D</span><span>Dagvik</span></a><nav class="site-nav goodbye-nav" aria-label="Dagvik"><a href="../privacy.html">${escapeHtml(t.privacyNav)}</a><a href="../terms.html">${escapeHtml(t.termsNav)}</a></nav></header>
+    <header class="site-header"><a class="wordmark" href="../index.html" aria-label="Dagvik"><img class="mark" src="../assets/icons/icon128.png" width="30" height="30" alt="" /><span>Dagvik</span></a><nav class="site-nav goodbye-nav" aria-label="Dagvik"><a href="../privacy.html">${escapeHtml(t.privacyNav)}</a><a href="../terms.html">${escapeHtml(t.termsNav)}</a></nav></header>
     <main id="main" class="goodbye-page section-wrap">
       <h1>${escapeHtml(t.title)}</h1>
       <p class="goodbye-lede">${escapeHtml(t.lede)}</p>
@@ -97,7 +97,7 @@ ${reasons}
         <div class="hero-actions"><a class="button button-secondary" href="${escapeHtml(STORE_URL)}">${escapeHtml(t.again)}</a><a class="text-link" href="${entities(`mailto:${SUPPORT_EMAIL}`)}">${escapeHtml(t.contact)}</a></div>
       </section>
     </main>
-    <footer class="site-footer section-wrap"><a class="wordmark" href="../index.html"><span class="mark">D</span><span>Dagvik</span></a><nav class="goodbye-languages-nav" aria-label="${escapeHtml(t.languages)}">${languages}</nav></footer>
+    <footer class="site-footer section-wrap"><a class="wordmark" href="../index.html"><img class="mark" src="../assets/icons/icon128.png" width="30" height="30" alt="" /><span>Dagvik</span></a><nav class="goodbye-languages-nav" aria-label="${escapeHtml(t.languages)}">${languages}</nav></footer>
   </body>
 </html>
 `
