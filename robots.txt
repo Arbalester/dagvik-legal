@@ -1,0 +1,7 @@
+# dagvik.com — every crawler, including AI and LLM crawlers, may read the site.
+# goodbye/, preview.html and 404.html stay crawlable on purpose: they carry
+# <meta name="robots" content="noindex">, which crawlers can only see if allowed in.
+User-agent: *
+Allow: /
+
+Sitemap: https://dagvik.com/sitemap.xml

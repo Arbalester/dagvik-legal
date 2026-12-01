@@ -19,7 +19,7 @@ import { LOCALES, REASONS, STRINGS } from './goodbye-strings.mjs'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const FORM_ACTION = process.env.DAGVIK_UNINSTALL_FEEDBACK_URL || 'https://cgasbtgfocdaewwjmxxc.supabase.co/functions/v1/uninstall-feedback'
 const STORE_URL = process.env.DAGVIK_STORE_URL || 'https://chromewebstore.google.com/search/Dagvik'
-const STYLE_VERSION = '20261129-2'
+const STYLE_VERSION = '20261201'
 const SUPPORT_EMAIL = 'support@dagvik.com'
 const GLOBE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
 const CHEVRON_ICON = '<svg class="goodbye-languages-chevron" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="m6 15 6-6 6 6"/></svg>'
@@ -61,6 +61,8 @@ const renderPage = ({ id, dir = 'ltr' }) => {
     <meta name="referrer" content="strict-origin" />
     <meta name="description" content="${escapeHtml(t.lede)}" />
     <title>${escapeHtml(t.title)} — Dagvik</title>
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/icon32.png" />
     <link rel="stylesheet" href="../styles.css?v=${STYLE_VERSION}" />
   </head>
   <body>

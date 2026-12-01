@@ -3,17 +3,172 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Dagvik is a calm Chrome new tab for time, tasks, links and focus. No account, works offline." />
-    <title>Dagvik — Make your new tab work for you</title>
-    <link rel="stylesheet" href="styles.css?v=20261003" />
+    <title>Dagvik — Free Chrome New Tab Extension for Tasks and Focus</title>
+    <meta name="description" content="Free Chrome new tab extension with clock, Google search, quick links, tasks with reminders, weather, Pomodoro and a website blocker. No account, works offline." />
+    <link rel="canonical" href="https://dagvik.com/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#08131f" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/icons/icon48.png" />
+    <link rel="apple-touch-icon" href="assets/icons/icon128.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dagvik" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://dagvik.com/" />
+    <meta property="og:title" content="Dagvik — Your Day in One New Tab" />
+    <meta property="og:description" content="A free Chrome new tab with tasks, quick links, weather, timers and focus tools. No account, works offline." />
+    <meta property="og:image" content="https://dagvik.com/assets/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dagvik new tab with tasks, weather, timer, clock, Google search and quick links" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dagvik — Your Day in One New Tab" />
+    <meta name="twitter:description" content="A free Chrome new tab with tasks, quick links, weather, timers and focus tools. No account, works offline." />
+    <meta name="twitter:image" content="https://dagvik.com/assets/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Dagvik new tab with tasks, weather, timer, clock, Google search and quick links" />
+    <link rel="alternate" type="text/plain" href="llms.txt" title="Dagvik summary for language models" />
+    <link rel="stylesheet" href="styles.css?v=20261201" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://dagvik.com/#organization",
+      "name": "Dagvik App",
+      "url": "https://dagvik.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dagvik.com/assets/icons/icon128.png",
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dagvik.com/#website",
+      "name": "Dagvik",
+      "url": "https://dagvik.com/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://dagvik.com/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dagvik.com/#webpage",
+      "url": "https://dagvik.com/",
+      "name": "Dagvik — Free Chrome New Tab Extension for Tasks and Focus",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://dagvik.com/#website" },
+      "about": { "@id": "https://dagvik.com/#app" },
+      "primaryImageOfPage": "https://dagvik.com/assets/dagvik-workspace.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dagvik.com/#app",
+      "name": "Dagvik",
+      "alternateName": "Dagvik — Your Day in One New Tab",
+      "description": "Dagvik is a free Chrome extension that replaces the new tab page with a calm workspace for the day: a clock with alarms, Google search, quick links, tasks with local reminders, weather, timers, Pomodoro, notes, a day planner and website blocking. It works offline and needs no account.",
+      "url": "https://dagvik.com/",
+      "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "New tab page",
+      "operatingSystem": "Google Chrome",
+      "browserRequirements": "Requires Google Chrome 116 or later",
+      "softwareVersion": "0.1.0",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": ["en", "zh-CN", "hi-IN", "es", "ar", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "te", "tr", "ta", "ko", "vi", "it", "pl"],
+      "image": "https://dagvik.com/assets/og-image.jpg",
+      "screenshot": "https://dagvik.com/assets/dagvik-workspace.png",
+      "featureList": [
+        "Clock and date with time zones and alarms",
+        "Google search with suggestions",
+        "Quick links",
+        "Tasks with local reminders",
+        "Weather with hourly and 7-day forecast",
+        "Timer with several countdowns in one widget",
+        "Pomodoro timer",
+        "Notes saved as you type",
+        "Day planner",
+        "Website blocker for any number of domains and their subdomains",
+        "Focus mode with an allow list",
+        "Any number of screens and widgets on a 40 px grid",
+        "17 built-in backgrounds and your own PNG, JPEG or WebP image",
+        "20 interface languages",
+        "Works offline without an account"
+      ],
+      "author": { "@id": "https://dagvik.com/#organization" },
+      "publisher": { "@id": "https://dagvik.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dagvik.com/#faq",
+      "isPartOf": { "@id": "https://dagvik.com/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Dagvik?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Dagvik is a free extension for Google Chrome that replaces the new tab page with a personal workspace for your day: a clock with alarms, Google search, quick links, tasks with reminders, weather, timers, Pomodoro, notes, a day planner and website blocking." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Dagvik free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every widget and tool is free, and there are no limits on screens, widgets, quick links, tasks or blocked sites. Dagvik shows no ads and does not sell personal data." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. There is no registration, email or password. You accept the Terms of Service on the first screen and your workspace opens. Weather and feedback use an anonymous session." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Dagvik work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my data stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Your workspace is stored in Chrome on this device, and your own backgrounds stay in the browser. Dagvik does not upload your tasks, notes, links or browsing history. Optional usage analytics are off by default and can be turned on or off in Settings." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Dagvik block distracting websites?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can block any number of domains together with their subdomains. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do task reminders and alarms work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Clock alarms can be snoozed for 5 minutes. If you allow it, Chrome keeps running in the background after its windows close so alarms and reminders still ring on time." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the layout?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add as many widgets as you like, including several of the same kind, each with its own settings. Create as many screens as you need, for example Home and Work, then move and resize widgets on a 40 px grid. Cancel restores the previous layout." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages and browsers does Dagvik support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The interface is available in 20 languages: English, Chinese (Simplified), Hindi, Spanish, Arabic, French, Bengali, Portuguese (Brazil), Russian, Indonesian, German, Japanese, Marathi, Telugu, Turkish, Tamil, Korean, Vietnamese, Italian and Polish. Dagvik is built for Google Chrome 116 and later." }
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header section-wrap">
-      <a class="wordmark" href="index.html" aria-label="Dagvik home"><span class="mark">D</span><span>Dagvik</span></a>
+      <a class="wordmark" href="./" aria-label="Dagvik home"><span class="mark">D</span><span>Dagvik</span></a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#features">Why Dagvik</a>
         <a href="#widgets">Widgets</a>
+        <a href="#faq">FAQ</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
       </nav>
@@ -22,30 +177,33 @@
     <main id="main">
       <section class="hero section-wrap">
         <div class="hero-copy">
-          <div class="hero-badge"><span class="status-dot"></span> A calm Chrome new tab</div>
+          <div class="hero-badge"><span class="status-dot"></span> Free new tab extension for Chrome</div>
           <h1>Make your new tab <span>work for you.</span></h1>
-          <p class="hero-lede">A quiet workspace for the first minute of your day. Keep the time, tasks, links and focus tools you need close — without turning your browser into another feed.</p>
+          <p class="hero-lede">Dagvik replaces Chrome’s new tab page with a quiet workspace for your day: clock, Google search, quick links, tasks with reminders, weather, timers and focus tools — without turning your browser into another feed.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="preview.html">See the product <span aria-hidden="true">→</span></a>
             <a class="text-link" href="#widgets">Explore the widgets <span aria-hidden="true">→</span></a>
           </div>
           <ul class="hero-points" aria-label="Dagvik principles">
-            <li><span class="check-mark" aria-hidden="true"></span>No account required</li>
+            <li><span class="check-mark" aria-hidden="true"></span>Free, no account required</li>
             <li><span class="check-mark" aria-hidden="true"></span>Works offline</li>
             <li><span class="check-mark" aria-hidden="true"></span>Your layout, your way</li>
           </ul>
         </div>
 
-        <div class="hero-visual" data-screenshot-slot="default-workspace" aria-label="Screenshot of the Dagvik default workspace" role="img">
+        <div class="hero-visual" data-screenshot-slot="default-workspace">
           <figure class="product-shell product-shell-real">
-            <img class="product-shot" src="assets/dagvik-workspace.png" alt="Dagvik workspace with tasks, weather, timer, clock, Google search and quick links" />
+            <picture>
+              <source type="image/webp" srcset="assets/dagvik-workspace-960.webp 960w, assets/dagvik-workspace.webp 1910w" sizes="(max-width: 980px) 100vw, 680px" />
+              <img class="product-shot" src="assets/dagvik-workspace.png" width="1910" height="1026" fetchpriority="high" decoding="async" alt="Dagvik new tab in Chrome with tasks, weather, timer, a large clock, Google search and quick links on a blue background" />
+            </picture>
             <figcaption class="product-caption"><span>Real Dagvik workspace</span><span>Work screen</span></figcaption>
           </figure>
         </div>
       </section>
 
       <section class="proof-strip section-wrap" aria-label="Dagvik highlights">
-        <span>Designed for a calmer start</span><span>No account, no email</span><span>Works offline</span><span>20 interface languages</span>
+        <span>Free Chrome extension</span><span>No account, no email</span><span>Works offline</span><span>20 interface languages</span>
       </section>
 
       <section id="features" class="section-wrap feature-section">
@@ -56,41 +214,56 @@
         <div class="feature-list">
           <article class="feature-row"><span class="feature-number">01</span><div><h3>Start with the essentials</h3><p>Time, search, tasks, weather and quick links are ready on the first screen. Or start from an empty screen and add only what you need.</p></div></article>
           <article class="feature-row"><span class="feature-number">02</span><div><h3>Shape the space around you</h3><p>Create as many screens as you like for home, work or study. Add widgets — even several of the same kind — then move and resize them on a calm 40 px grid.</p></div></article>
-          <article class="feature-row"><span class="feature-number">03</span><div><h3>Protect your attention</h3><p>Focus mode, Pomodoro and site blocking make room for deep work. Task reminders appear in a small window with a short sound, without system notifications.</p></div></article>
+          <article class="feature-row"><span class="feature-number">03</span><div><h3>Protect your attention</h3><p>Focus mode, a Pomodoro timer and a website blocker make room for deep work. Task reminders and clock alarms appear in a small window with a short sound, without system notifications.</p></div></article>
         </div>
       </section>
 
       <section id="widgets" class="section-wrap widget-section">
         <div class="section-heading section-heading-compact"><div><p class="section-kicker">The widget shelf</p><h2>Build the screen<br /><span>you actually need.</span></h2></div><p>Every widget and tool is free. Add as many as your day asks for.</p></div>
         <div class="widget-list">
-          <div class="widget-group"><div class="widget-group-heading"><strong>Widgets</strong><span>Place them anywhere on a screen</span></div><ul>
-            <li><strong>Clock &amp; date</strong><span>Time zones and clean date formats.</span><b>Free</b></li>
+          <div class="widget-group"><div class="widget-group-heading"><h3>Widgets</h3><span>Place them anywhere on a screen</span></div><ul>
+            <li><strong>Clock &amp; date</strong><span>Time zones, clean date formats and alarms.</span><b>Free</b></li>
             <li><strong>Google search</strong><span>Search with suggestions, without leaving your workspace.</span><b>Free</b></li>
             <li><strong>Quick links</strong><span>Your everyday places, one click away.</span><b>Free</b></li>
             <li><strong>Tasks</strong><span>Keep the next few actions visible, with reminders.</span><b>Free</b></li>
             <li><strong>Weather</strong><span>Conditions now, by the hour and for seven days.</span><b>Free</b></li>
-            <li><strong>Timer</strong><span>A small timer for the work in front of you.</span><b>Free</b></li>
+            <li><strong>Timer</strong><span>Several countdowns in one widget, each with its own name.</span><b>Free</b></li>
             <li><strong>Notes</strong><span>Keep a short thought close by; saved as you type.</span><b>Free</b></li>
             <li><strong>Day planner</strong><span>Turn today into a simple plan.</span><b>Free</b></li>
           </ul></div>
-          <div class="widget-group"><div class="widget-group-heading"><strong>Focus tools</strong><span>Always one click away</span></div><ul>
+          <div class="widget-group"><div class="widget-group-heading"><h3>Focus tools</h3><span>Always one click away</span></div><ul>
             <li><strong>Pomodoro</strong><span>Focus and break cycles without notifications.</span><b>Free</b></li>
             <li><strong>Focus mode</strong><span>Block everything except the sites you allow.</span><b>Free</b></li>
             <li><strong>Site blocking</strong><span>Block any number of domains and their subdomains.</span><b>Free</b></li>
             <li><strong>Screens</strong><span>Separate layouts and backgrounds for each part of your day.</span><b>Free</b></li>
-            <li><strong>Backgrounds</strong><span>Built-in presets or your own PNG, JPEG or WebP image.</span><b>Free</b></li>
+            <li><strong>Backgrounds</strong><span>17 built-in gradients and photos, or your own PNG, JPEG or WebP image.</span><b>Free</b></li>
           </ul></div>
         </div>
       </section>
 
-      <section class="privacy-section section-wrap">
-        <div><p class="section-kicker">Private by design</p><h2>Your workspace<br /><span>stays yours.</span></h2></div>
+      <section class="privacy-section section-wrap" aria-labelledby="privacy-title">
+        <div><p class="section-kicker">Private by design</p><h2 id="privacy-title">Your workspace<br /><span>stays yours.</span></h2></div>
         <div class="privacy-copy"><p>Dagvik keeps your workspace on this device. An anonymous session supports weather and feedback without registration. Optional usage analytics can be turned on or off in Settings.</p><ul><li><span class="check-mark" aria-hidden="true"></span>Use your workspace offline</li><li><span class="check-mark" aria-hidden="true"></span>Background images and browsing history stay on your device</li><li><span class="check-mark" aria-hidden="true"></span>Read the <a href="privacy.html">Privacy Policy</a></li></ul></div>
+      </section>
+
+      <section id="faq" class="faq-section section-wrap" aria-labelledby="faq-title">
+        <div class="section-heading section-heading-compact"><div><p class="section-kicker">FAQ</p><h2 id="faq-title">Questions,<br /><span>answered.</span></h2></div><p>Short answers about price, privacy, offline use and what Dagvik can do.</p></div>
+        <div class="faq-list">
+          <article class="faq-item"><h3>What is Dagvik?</h3><p>Dagvik is a free extension for Google Chrome that replaces the new tab page with a personal workspace for your day: a clock with alarms, Google search, quick links, tasks with reminders, weather, timers, Pomodoro, notes, a day planner and website blocking.</p></article>
+          <article class="faq-item"><h3>Is Dagvik free?</h3><p>Yes. Every widget and tool is free, and there are no limits on screens, widgets, quick links, tasks or blocked sites. Dagvik shows no ads and does not sell personal data.</p></article>
+          <article class="faq-item"><h3>Do I need an account?</h3><p>No. There is no registration, email or password. You accept the Terms of Service on the first screen and your workspace opens. Weather and feedback use an anonymous session.</p></article>
+          <article class="faq-item"><h3>Does Dagvik work offline?</h3><p>Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour.</p></article>
+          <article class="faq-item"><h3>Where is my data stored?</h3><p>Your workspace is stored in Chrome on this device, and your own backgrounds stay in the browser. Dagvik does not upload your tasks, notes, links or browsing history. Optional usage analytics are off by default and can be turned on or off in Settings. Details are in the <a href="privacy.html">Privacy Policy</a>.</p></article>
+          <article class="faq-item"><h3>Can Dagvik block distracting websites?</h3><p>Yes. You can block any number of domains together with their subdomains. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off.</p></article>
+          <article class="faq-item"><h3>How do task reminders and alarms work?</h3><p>At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Clock alarms can be snoozed for 5 minutes. If you allow it, Chrome keeps running in the background after its windows close so alarms and reminders still ring on time.</p></article>
+          <article class="faq-item"><h3>Can I change the layout?</h3><p>Yes. Add as many widgets as you like, including several of the same kind, each with its own settings. Create as many screens as you need, for example Home and Work, then move and resize widgets on a 40 px grid. Cancel restores the previous layout.</p></article>
+          <article class="faq-item"><h3>Which languages and browsers does Dagvik support?</h3><p>The interface is available in 20 languages: English, Chinese (Simplified), Hindi, Spanish, Arabic, French, Bengali, Portuguese (Brazil), Russian, Indonesian, German, Japanese, Marathi, Telugu, Turkish, Tamil, Korean, Vietnamese, Italian and Polish. Dagvik is built for Google Chrome 116 and later.</p></article>
+        </div>
       </section>
 
       <section class="final-cta section-wrap"><p class="section-kicker">Make the next tab count</p><h2>A clearer place<br /><span>to begin.</span></h2><div class="hero-actions"><a class="button button-primary" href="preview.html">See the product <span aria-hidden="true">→</span></a><a class="text-link" href="terms.html">Read the terms <span aria-hidden="true">→</span></a></div></section>
     </main>
 
-    <footer class="site-footer section-wrap"><a class="wordmark" href="index.html"><span class="mark">D</span><span>Dagvik</span></a><span class="footer-note">A calmer new tab for focused work.</span><nav aria-label="Footer navigation"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></footer>
+    <footer class="site-footer section-wrap"><a class="wordmark" href="./"><span class="mark">D</span><span>Dagvik</span></a><span class="footer-note">A calmer new tab for focused work.</span><nav aria-label="Footer navigation"><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></footer>
   </body>
 </html>

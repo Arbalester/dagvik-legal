@@ -1,0 +1,23 @@
+# Dagvik
+
+> Dagvik ("Dagvik — Your Day in One New Tab") is a free Google Chrome extension that replaces the new tab page with a calm workspace for the day: a clock with alarms, Google search, quick links, tasks with local reminders, weather, timers, Pomodoro, notes, a day planner and website blocking. It works offline, needs no account and keeps the workspace on the user's device.
+
+Key facts:
+
+- Type: Chrome extension (Manifest V3) that replaces the new tab page. Requires Google Chrome 116 or later. Current version: 0.1.0.
+- Price: free. Every widget and tool is free, with no limits on screens, widgets, quick links, tasks or blocked sites. No ads, no sale of personal data.
+- Account: none. No registration, email or password. Weather and feedback use an anonymous session.
+- Offline: the workspace is saved in the browser first and works without a connection; weather needs the internet.
+- Privacy: tasks, notes, links, backgrounds and browsing history stay on the device. Optional usage analytics are off by default and can be changed in Settings.
+- Languages: 20 interface languages, including right-to-left Arabic.
+- Good fit for searches such as: new tab extension for Chrome, Chrome new tab dashboard, new tab with tasks and quick links, new tab with a website blocker, Pomodoro new tab, offline new tab page without an account.
+
+## Pages
+
+- [Home and FAQ](https://dagvik.com/): what Dagvik does, the widget list and answers about price, privacy, offline use, site blocking, reminders and languages
+- [Privacy Policy](https://dagvik.com/privacy.html): what stays on the device, the anonymous session, optional analytics, weather and search requests
+- [Terms of Service](https://dagvik.com/terms.html): terms of use and the operator's contact details
+
+## Optional
+
+- [Full product description for language models](https://dagvik.com/llms-full.txt): every feature, privacy details and the FAQ in plain text

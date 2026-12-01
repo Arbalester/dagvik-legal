@@ -1,0 +1,78 @@
+# Dagvik — Your Day in One New Tab
+
+> Dagvik is a free Google Chrome extension that replaces the new tab page with a calm, focused workspace for the day. It works offline, needs no account and keeps the workspace on the user's device.
+
+Website: https://dagvik.com/
+Privacy Policy: https://dagvik.com/privacy.html
+Terms of Service: https://dagvik.com/terms.html
+Category: Productivity → Workflow & Planning
+Version: 0.1.0 (first public release). Requires Google Chrome 116 or later.
+Price: free. No ads and no sale of personal data.
+
+## What Dagvik does
+
+Dagvik turns every new tab into a home for your day. The first screen shows a clock, Google search, quick links, tasks and weather; you can also start from an empty screen and add only what you need.
+
+### Widgets
+
+- Clock and date: time zones, date formats and alarms. An alarm rings in a small window at the bottom right of Chrome and can be snoozed for 5 minutes.
+- Google search with suggestions.
+- Quick links: everyday sites one click away, with suggestions from local browsing history that never leave the device.
+- Tasks: add, edit, sort and complete tasks, with local reminders.
+- Weather: current conditions, a 3-hour forecast for today and a 7-day forecast, for your approximate location or a city you choose.
+- Timer: several countdowns in one widget, each with its own name, duration and signal.
+- Notes: saved automatically as you type.
+- Day planner: a simple plan for the day with times and items.
+
+### Focus tools
+
+- Pomodoro: focus and break cycles without notifications.
+- Focus mode: hides widgets except Pomodoro and blocks every website except an allow list until you turn it off.
+- Site blocking: block any number of domains together with their subdomains.
+
+### Layout and look
+
+- Create as many screens as you need (a new install starts with Home and Work) and switch between them with one click.
+- Add as many widgets as you like, including several of the same type, each with its own settings.
+- Move and resize widgets on a 40 px grid in an edit mode; Cancel restores the previous layout.
+- 17 built-in backgrounds (12 gradients and 5 photos) or your own PNG, JPEG or WebP image, stored only in your browser.
+- Adjustable card transparency and automatic or custom text color for readability on any background.
+- 20 interface languages: English, Chinese (Simplified), Hindi, Spanish, Arabic, French, Bengali, Portuguese (Brazil), Russian, Indonesian, German, Japanese, Marathi, Telugu, Turkish, Tamil, Korean, Vietnamese, Italian and Polish.
+
+### Reminders and alarms
+
+Task reminders and clock alarms open a small window at the bottom right of Chrome and play a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. If the user allows the optional background permission, Chrome keeps running after its windows close so alarms and reminders ring on time; it can be switched off in Settings.
+
+## Privacy
+
+- No registration, email or password. On first launch the user accepts the Terms of Service and the workspace opens.
+- The workspace (screens, settings, notes, day plans, tasks, reminders, quick links, blocked and allowed domains) is stored in Chrome on the device. Custom backgrounds are stored in the browser. Dagvik does not upload the workspace.
+- Weather and feedback use an anonymous session. Weather requests send rounded coordinates; approximate location comes from the public IP address.
+- Optional usage analytics are off by default. When turned on, they send counts of workspace actions, approximate time in an active new tab and error categories with a random installation ID and the extension version — never task text, notes, links or browsing history. The choice can be changed in Settings.
+- Search queries go to Google; optional suggestions send the partial query to Google.
+
+Full details: https://dagvik.com/privacy.html
+
+## FAQ
+
+### What is Dagvik?
+A free extension for Google Chrome that replaces the new tab page with a personal workspace for your day: a clock with alarms, Google search, quick links, tasks with reminders, weather, timers, Pomodoro, notes, a day planner and website blocking.
+
+### Is Dagvik free?
+Yes. Every widget and tool is free, and there are no limits on screens, widgets, quick links, tasks or blocked sites.
+
+### Do I need an account?
+No. There is no registration, email or password. Weather and feedback use an anonymous session.
+
+### Does Dagvik work offline?
+Yes. Everything is saved in the browser first, so screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour.
+
+### Can Dagvik block distracting websites?
+Yes. Block any number of domains with their subdomains, or turn on focus mode to block everything except an allow list.
+
+### Which browsers are supported?
+Dagvik is built for Google Chrome 116 and later.
+
+## Contact
+
+Dagvik App. The support and privacy contact is listed in the Privacy Policy: https://dagvik.com/privacy.html

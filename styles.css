@@ -249,7 +249,7 @@ h3 { font-size: 20px; line-height: 1.1; }
 .section-heading-compact { margin-bottom: 44px; }
 .widget-list { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; border-top: 1px solid var(--line); }
 .widget-group-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 19px 0 15px; border-bottom: 1px solid var(--line); }
-.widget-group-heading strong { font-size: 18px; }
+.widget-group-heading strong, .widget-group-heading h3 { font-size: 18px; line-height: 1.65; letter-spacing: normal; }
 .widget-group-heading span { color: var(--faint); font-size: 11px; }
 .widget-group ul { margin: 0; padding: 0; list-style: none; }
 .widget-group li { display: grid; grid-template-columns: minmax(120px, 0.65fr) 1fr auto; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
@@ -263,6 +263,13 @@ h3 { font-size: 20px; line-height: 1.1; }
 .privacy-copy ul { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 13px; }
 .privacy-copy li + li { margin-top: 11px; }
 .privacy-copy a { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+.faq-section { padding: 120px 0 0; }
+.faq-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; border-top: 1px solid var(--line); }
+.faq-item { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.faq-item h3 { font-size: 19px; letter-spacing: -0.035em; line-height: 1.25; }
+.faq-item p { max-width: 540px; margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+.faq-item a { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+picture { display: block; }
 .final-cta { padding: 142px 0 156px; text-align: center; }
 .final-cta .section-kicker { margin-bottom: 20px; }
 .final-cta h2 { margin-bottom: 32px; }
@@ -327,6 +334,8 @@ h3 { font-size: 20px; line-height: 1.1; }
   .widget-section { padding-bottom: 100px; }
   .widget-list { grid-template-columns: 1fr; gap: 38px; }
   .privacy-section { grid-template-columns: 1fr; gap: 34px; padding: 72px 0; }
+  .faq-section { padding-top: 90px; }
+  .faq-list { grid-template-columns: 1fr; }
   .final-cta { padding: 100px 0 120px; }
   .preview-page { padding-top: 58px; }
   .product-shell-large .product-canvas { height: 430px; }
