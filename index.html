@@ -29,7 +29,7 @@
     <meta name="twitter:image" content="https://dagvik.com/assets/og-image.jpg" />
     <meta name="twitter:image:alt" content="Dagvik new tab with tasks, weather, timer, clock, Google search and quick links" />
     <link rel="alternate" type="text/plain" href="llms.txt" title="Dagvik summary for language models" />
-    <link rel="stylesheet" href="styles.css?v=20261201" />
+    <link rel="stylesheet" href="styles.css?v=20261201-2" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +62,8 @@
       "inLanguage": "en",
       "isPartOf": { "@id": "https://dagvik.com/#website" },
       "about": { "@id": "https://dagvik.com/#app" },
-      "primaryImageOfPage": "https://dagvik.com/assets/dagvik-workspace.png"
+      "primaryImageOfPage": "https://dagvik.com/assets/dagvik-workspace.png",
+      "video": { "@id": "https://dagvik.com/#video" }
     },
     {
       "@type": "SoftwareApplication",
@@ -103,6 +104,20 @@
         "Works offline without an account"
       ],
       "author": { "@id": "https://dagvik.com/#organization" },
+      "publisher": { "@id": "https://dagvik.com/#organization" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://dagvik.com/#video",
+      "name": "Dagvik in 43 seconds",
+      "description": "A tour of the Dagvik new tab in Chrome, recorded in the real extension: tasks and timers, blocking a distracting site, a separate Work screen, adding a widget and changing the background.",
+      "thumbnailUrl": "https://dagvik.com/assets/dagvik-trailer-poster.jpg",
+      "uploadDate": "2026-12-01",
+      "duration": "PT43S",
+      "contentUrl": "https://dagvik.com/assets/dagvik-trailer.mp4",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://dagvik.com/#webpage" },
+      "about": { "@id": "https://dagvik.com/#app" },
       "publisher": { "@id": "https://dagvik.com/#organization" }
     },
     {
@@ -166,6 +181,7 @@
     <header class="site-header section-wrap">
       <a class="wordmark" href="./" aria-label="Dagvik home"><img class="mark" src="assets/icons/icon128.png" width="30" height="30" alt="" /><span>Dagvik</span></a>
       <nav class="site-nav" aria-label="Main navigation">
+        <a href="#tour">Tour</a>
         <a href="#features">Why Dagvik</a>
         <a href="#widgets">Widgets</a>
         <a href="#faq">FAQ</a>
@@ -182,7 +198,7 @@
           <p class="hero-lede">Dagvik replaces Chrome’s new tab page with a quiet workspace for your day: clock, Google search, quick links, tasks with reminders, weather, timers and focus tools — without turning your browser into another feed.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="preview.html">See the product <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#widgets">Explore the widgets <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#tour">Watch the 43-second tour <span aria-hidden="true">→</span></a>
           </div>
           <ul class="hero-points" aria-label="Dagvik principles">
             <li><span class="check-mark" aria-hidden="true"></span>Free, no account required</li>
@@ -204,6 +220,20 @@
 
       <section class="proof-strip section-wrap" aria-label="Dagvik highlights">
         <span>Free Chrome extension</span><span>No account, no email</span><span>Works offline</span><span>20 interface languages</span>
+      </section>
+
+      <section id="tour" class="section-wrap tour-section" aria-labelledby="tour-title">
+        <div class="section-heading section-heading-compact">
+          <div><p class="section-kicker">43-second tour</p><h2 id="tour-title">Watch a day<br /><span>take shape.</span></h2></div>
+          <p>Recorded in the real extension: tasks and timers, a blocked site that stays closed, a separate Work screen, a new widget and a new background.</p>
+        </div>
+        <figure class="product-shell product-shell-real tour-video">
+          <video controls preload="none" playsinline poster="assets/dagvik-trailer-poster.jpg" width="1920" height="1080" aria-label="Dagvik tour, 43 seconds, recorded in the real extension, with ambient music">
+            <source src="assets/dagvik-trailer.mp4" type="video/mp4" />
+            <a href="assets/dagvik-trailer.mp4">Download the Dagvik tour video (MP4, 9 MB)</a>
+          </video>
+          <figcaption class="product-caption"><span>Real Dagvik extension</span><span>43 s · ambient music</span></figcaption>
+        </figure>
       </section>
 
       <section id="features" class="section-wrap feature-section">

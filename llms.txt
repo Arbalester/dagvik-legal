@@ -15,6 +15,7 @@ Key facts:
 ## Pages
 
 - [Home and FAQ](https://dagvik.com/): what Dagvik does, the widget list and answers about price, privacy, offline use, site blocking, reminders and languages
+- [Tour video](https://dagvik.com/assets/dagvik-trailer.mp4): a 43-second recording of the real extension (tasks and timers, blocking a site, a Work screen, adding a widget, changing the background), with ambient music and no speech
 - [Privacy Policy](https://dagvik.com/privacy.html): what stays on the device, the anonymous session, optional analytics, weather and search requests
 - [Terms of Service](https://dagvik.com/terms.html): terms of use and the operator's contact details
 
