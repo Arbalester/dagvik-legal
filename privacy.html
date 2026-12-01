@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy Policy — Dagvik</title>
-    <meta name="description" content="How Dagvik, the Chrome new tab extension, handles data: your workspace stays on your device, weather and feedback use an anonymous session, analytics are optional." />
+    <meta name="description" content="How Dagvik, the Chrome new tab extension, handles data: your workspace stays on your device, weather and feedback use an anonymous session, analytics are optional and error reports are scrubbed." />
     <link rel="canonical" href="https://dagvik.com/privacy.html" />
     <meta name="theme-color" content="#08131f" />
     <link rel="icon" href="favicon.ico?v=2" sizes="any" />
@@ -23,38 +23,50 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header"><a class="wordmark" href="./" aria-label="Dagvik home"><img class="mark" src="assets/icons/icon128.png" width="30" height="30" alt="" /><span>Dagvik</span></a><nav class="site-nav" aria-label="Main navigation"><a href="./">Home</a><a href="terms.html">Terms</a></nav></header>
     <main id="main" class="legal-page section-wrap">
-    <p class="eyebrow">Dagvik / Legal</p><h1>Privacy Policy</h1><p class="legal-updated">Last updated: November 30, 2026</p>
-    <p class="legal-lede">Dagvik is a Chrome new-tab extension. Your workspace is stored on this device. You can use the workspace offline and manage optional usage analytics in Settings.</p>
+    <p class="eyebrow">Dagvik / Legal</p><h1>Privacy Policy</h1><p class="legal-updated">Last updated: December 1, 2026</p>
+    <p class="legal-lede">Dagvik is a Chrome new-tab extension. Your workspace is stored on this device. You can use the workspace offline and manage optional usage analytics in Settings. Dagvik also sends error reports as described below.</p>
       <div class="legal-content">
         <h2>1. Controller and contact</h2>
         <p>Dagvik App. Email: <a href="&#109;&#x61;&#105;&#x6c;&#116;&#x6f;&#58;&#x73;&#117;&#x70;&#112;&#x6f;&#114;&#x74;&#64;&#x64;&#97;&#x67;&#118;&#x69;&#107;&#x2e;&#99;&#x6f;&#109;">&#115;&#x75;&#112;&#x70;&#111;&#x72;&#116;&#x40;&#100;&#x61;&#103;&#x76;&#105;&#x6b;&#46;&#x63;&#111;&#x6d;</a>.</p>
 
         <h2>2. Data on your device</h2>
-        <p>Chrome stores your screens, settings, notes, day plans, tasks, reminders, quick links and blocked and allowed domains. Your custom backgrounds and their small previews are stored in the browser's IndexedDB. Dagvik does not upload this workspace. Local diagnostics keep up to 100 entries for up to seven days. The extension stores your acceptance of the Terms of Service and your analytics choice separately. Clearing the extension's Chrome data or uninstalling it removes its local copy.</p>
+        <p>Chrome stores your screens, settings, notes, day plans, tasks, reminders, quick links and blocked and allowed domains. Your custom backgrounds and their small previews are stored in the browser's IndexedDB. Dagvik does not upload the contents of this workspace. Local diagnostics keep up to 100 entries for up to seven days. The extension stores your acceptance of the Terms of Service and your analytics choice separately. Clearing the extension's Chrome data or uninstalling it removes its local copy.</p>
 
         <h2>3. Anonymous session</h2>
         <p>When Supabase is configured, accepting the Terms starts or resumes an anonymous session for weather and feedback. Supabase assigns an identity to your browser profile and receives your IP address while serving requests. Access and refresh tokens are stored in the profile. Uninstalling or clearing extension storage removes the browser copy. Server records may remain to operate and protect the service or handle your requests.</p>
 
         <h2>4. Optional usage analytics</h2>
-    <p>When Supabase is configured, you can opt in to usage analytics with a separate checkbox on the first layout selection screen. Analytics is off by default. You can change your choice in Settings. If analytics is enabled, Dagvik sends counts of new-tab openings and actions in the workspace, approximate time in the focused new tab, and counts grouped by error category. Each batch carries a random installation ID, a batch ID to avoid duplicate counts, and the extension version. The server records when it receives the batch. We use this information to measure which features people use and identify reliability problems. We do not send search text, browsing history, URLs, domains, account details, workspace content, error messages or stack traces in analytics.</p>
-        <p>Supabase processes analytics on our behalf. As with other internet services, it receives the request IP address as part of serving and securing the request. The analytics database does not store IP addresses. An hourly job deletes uploads from the analytics database once they are more than 90 days old from receipt. This applies to usage counts and error categories. Turn analytics off in Settings at any time to stop collection and clear unsent counts. To ask us to delete already received data, email us the analytics ID shown in Settings. Save the ID before uninstalling if you need to contact us later.</p>
+        <p>When Supabase is configured, you can opt in to usage analytics with a separate checkbox on the first layout selection screen. Analytics is off by default, and you can change your choice in Settings. If analytics is enabled, Dagvik sends:</p>
+        <ul>
+          <li>counts of new-tab openings and workspace actions, and approximate time in the focused new tab;</li>
+          <li>a history of actions with their times, such as opening a new tab, adding or removing a widget (with its type), creating or completing a task and changing the block list;</li>
+          <li>a device and workspace snapshot: browser brand and major version, operating system, whether the device is mobile, screen and window size, pixel ratio, browser language, Dagvik interface language and time zone; the number of screens, widgets of each type, quick links, tasks and blocked domains; the background type, the text color mode and whether reminders work with the browser closed;</li>
+          <li>the error reports described below, linked to this installation.</li>
+        </ul>
+        <p>This data carries a random installation ID, a batch ID to avoid duplicates and the extension version. The installation ID is not linked to your anonymous session, your feedback or any account. Turning analytics off and on again creates a new installation ID. We use this information to understand how Dagvik is installed and used and to find and fix problems. We do not send search text, browsing history, URLs, domains, account details or the contents of your tasks, notes, links and screens.</p>
 
-        <h2>5. Weather, search and website icons</h2>
+        <h2>5. Error reports</h2>
+        <p>After you accept the Terms, Dagvik sends a report when an error happens in the extension. A report contains the area where the error happened, its category, the error name and message, the stack trace with positions in Dagvik's own code, the extension version, the browser brand and major version, and the time. Before sending, Dagvik removes web addresses, domains, email addresses, IP addresses, embedded data and access tokens from the text and limits its length. The extra details that local diagnostics keep on your device are not sent. Dagvik sends at most 20 reports an hour and the same error at most once an hour. Without analytics consent, a report carries no installation ID, so we cannot link it to you or to other data. With analytics enabled, it carries the installation ID. There is no setting to turn anonymous error reports off; you can object to them by emailing <a href="&#109;&#x61;&#105;&#x6c;&#116;&#x6f;&#58;&#x73;&#117;&#x70;&#112;&#x6f;&#114;&#x74;&#64;&#x64;&#97;&#x67;&#118;&#x69;&#107;&#x2e;&#99;&#x6f;&#109;">&#115;&#x75;&#112;&#x70;&#111;&#x72;&#116;&#x40;&#100;&#x61;&#103;&#x76;&#105;&#x6b;&#46;&#x63;&#111;&#x6d;</a>.</p>
+
+        <h2>6. Analytics storage and deletion</h2>
+        <p>Supabase processes analytics and error reports on our behalf. As with other internet services, it receives the request IP address as part of serving and securing the request. The analytics database does not store IP addresses. An hourly job deletes counts, events and error reports 90 days after receipt, and the snapshot of an installation that has sent nothing for 90 days. Turn analytics off in Settings at any time to stop collection and clear unsent data. To ask us to delete data we have already received, email us the analytics ID shown in Settings. Save the ID before uninstalling if you need to contact us later. Anonymous error reports cannot be found by ID and are deleted after 90 days.</p>
+
+        <h2>7. Weather, search and website icons</h2>
         <ul>
           <li>For current-location weather, ipwho.is estimates your city from your public IP address and the result is cached locally for 12 hours. Supabase receives forecast coordinates rounded to 0.1 degrees and uses a two-day shared cache backed by Open-Meteo. On cache misses, quotas use a verified anonymous identity or hashed IP address. Quota records expire after one day. When the service is unavailable, forecasts go directly to Open-Meteo. The city picker also sends city searches to Open-Meteo. Forecasts are cached locally for up to an hour.</li>
           <li>With Google autocomplete enabled, Google receives the partial search text. Submitting a search sends that query to the selected provider: Google, Bing, DuckDuckGo, Brave Search, Yahoo or Ecosia.</li>
           <li>Quick links and blocked or allowed lists load an icon from the website or Google's favicon service using the site's origin. Quick-link suggestions use cached Chrome icons. After you grant optional History permission, Dagvik reads up to 500 recent entries locally to rank suggestions.</li>
         </ul>
 
-        <h2>6. Support and older versions</h2>
+        <h2>8. Support and older versions</h2>
         <p>When you submit the feedback form, Supabase receives the category, optional name, reply email, message, locale and extension version. We link the message to your anonymous session to limit abuse and keep it as needed to investigate, reply or meet legal obligations. Email us about feedback, session records or data synchronized by earlier builds. Include a reference such as the address you used for feedback.</p>
         <p>After you remove Dagvik, Chrome opens a goodbye page on dagvik.com in your interface language. The address carries only that language. The page has an optional survey and sends nothing unless you submit it. Supabase then receives the reason you chose, your comment, an optional reply email and the page language, and records the time. We keep these answers for 180 days to improve Dagvik and to reply if you asked us to. To limit spam, the service keeps a hash of your IP address for about a day and does not store the address with your answer.</p>
 
-        <h2>7. Legal bases, service providers and rights</h2>
-        <p>Where the GDPR applies, we process optional usage analytics on the basis of consent. Withdrawing consent does not affect processing that took place before withdrawal. Processing necessary to provide a feature you request relies on performance of the service contract, where applicable. We rely on legitimate interests to protect the service from abuse and respond to support requests. Supabase hosts anonymous session, weather cache, feedback, uninstall survey and analytics data in Ireland. Where applicable, international transfers by Supabase are governed by the safeguards in its data processing agreement, including standard contractual clauses. The other service providers listed above apply their own privacy policies to the requests they receive.</p>
+        <h2>9. Legal bases, service providers and rights</h2>
+        <p>Where the GDPR applies, we process optional usage analytics, including the history of actions, the device snapshot and error reports linked to an installation, on the basis of consent. Withdrawing consent does not affect processing that took place before withdrawal. Processing necessary to provide a feature you request relies on performance of the service contract, where applicable. We rely on legitimate interests to send error reports without an installation ID so we can find and fix faults, to protect the service from abuse and to respond to support requests. You can object to this processing at any time. Supabase hosts anonymous session, weather cache, feedback, uninstall survey, analytics and error report data in Ireland. Where applicable, international transfers by Supabase are governed by the safeguards in its data processing agreement, including standard contractual clauses. The other service providers listed above apply their own privacy policies to the requests they receive.</p>
         <p>Depending on the law that applies, you may ask us to access, correct, delete, restrict or transfer your personal data, object to its processing or withdraw consent. You may also lodge a complaint with your data protection authority. Dagvik does not sell personal data or use it for advertising, lending or credit decisions.</p>
 
-        <h2>8. Changes</h2>
+        <h2>10. Changes</h2>
         <p>This policy describes this release. If we make material changes to our data practices, we will disclose them in the extension and update this policy and the store listing.</p>
       </div>
     </main>

@@ -49,7 +49,8 @@ Task reminders and clock alarms open a small window at the bottom right of Chrom
 - No registration, email or password. On first launch the user accepts the Terms of Service and the workspace opens.
 - The workspace (screens, settings, notes, day plans, tasks, reminders, quick links, blocked and allowed domains) is stored in Chrome on the device. Custom backgrounds are stored in the browser. Dagvik does not upload the workspace.
 - Weather and feedback use an anonymous session. Weather requests send rounded coordinates; approximate location comes from the public IP address.
-- Optional usage analytics are off by default. When turned on, they send counts of workspace actions, approximate time in an active new tab and error categories with a random installation ID and the extension version — never task text, notes, links or browsing history. The choice can be changed in Settings.
+- Optional usage analytics are off by default. When turned on, they send counts and a timed history of workspace actions, a device and workspace snapshot (browser, operating system, screen size, language, time zone and item counts) and error reports with a random installation ID and the extension version — never task text, notes, links, domains or browsing history. The choice can be changed in Settings.
+- Error reports with links, domains, email addresses and tokens removed are sent after the Terms are accepted; without analytics consent they carry no installation ID.
 - Search queries go to Google; optional suggestions send the partial query to Google.
 
 Full details: https://dagvik.com/privacy.html
