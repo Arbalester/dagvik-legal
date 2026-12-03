@@ -8,8 +8,8 @@
 //
 // Environment overrides:
 //   DAGVIK_UNINSTALL_FEEDBACK_URL  form action (default: production function)
-//   DAGVIK_STORE_URL               reinstall link (default: Chrome Web Store search;
-//                                  switch to the item page once it is published)
+//   DAGVIK_STORE_URL               reinstall link (default: the Dagvik item page in
+//                                  the Chrome Web Store)
 
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -18,7 +18,7 @@ import { LOCALES, REASONS, STRINGS } from './goodbye-strings.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const FORM_ACTION = process.env.DAGVIK_UNINSTALL_FEEDBACK_URL || 'https://cgasbtgfocdaewwjmxxc.supabase.co/functions/v1/uninstall-feedback'
-const STORE_URL = process.env.DAGVIK_STORE_URL || 'https://chromewebstore.google.com/search/Dagvik'
+const STORE_URL = process.env.DAGVIK_STORE_URL || 'https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb'
 const STYLE_VERSION = '20261201'
 const SUPPORT_EMAIL = 'support@dagvik.com'
 const GLOBE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'

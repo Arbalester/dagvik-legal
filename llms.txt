@@ -4,6 +4,7 @@
 
 Key facts:
 
+- Install: https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb (Chrome Web Store, free).
 - Type: Chrome extension (Manifest V3) that replaces the new tab page. Requires Google Chrome 116 or later. Current version: 0.1.0.
 - Price: free. Every widget and tool is free, with no limits on screens, widgets, quick links, tasks or blocked sites. No ads, no sale of personal data.
 - Account: none. No registration, email or password. Weather and feedback use an anonymous session.
@@ -14,6 +15,7 @@ Key facts:
 
 ## Pages
 
+- [Dagvik in the Chrome Web Store](https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb): install page with screenshots and the promo video
 - [Home and FAQ](https://dagvik.com/): what Dagvik does, the widget list and answers about price, privacy, offline use, site blocking, reminders and languages
 - [Tour video](https://dagvik.com/assets/dagvik-trailer.mp4): a 43-second recording of the real extension (tasks and timers, blocking a site, a Work screen, adding a widget, changing the background), with ambient music and no speech
 - [Privacy Policy](https://dagvik.com/privacy.html): what stays on the device, the anonymous session, optional analytics, weather and search requests

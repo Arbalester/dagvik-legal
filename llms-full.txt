@@ -2,6 +2,7 @@
 
 > Dagvik is a free Google Chrome extension that replaces the new tab page with a calm, focused workspace for the day. It works offline, needs no account and keeps the workspace on the user's device.
 
+Install (Chrome Web Store): https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb
 Website: https://dagvik.com/
 Privacy Policy: https://dagvik.com/privacy.html
 Terms of Service: https://dagvik.com/terms.html
@@ -56,6 +57,9 @@ Task reminders and clock alarms open a small window at the bottom right of Chrom
 Full details: https://dagvik.com/privacy.html
 
 ## FAQ
+
+### How do I install Dagvik?
+Open Dagvik in the Chrome Web Store (https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb) and click Add to Chrome. Then open a new tab, accept the Terms of Service and choose a starting layout.
 
 ### What is Dagvik?
 A free extension for Google Chrome that replaces the new tab page with a personal workspace for your day: a clock with alarms, Google search, quick links, tasks with reminders, weather, timers, Pomodoro, notes, a day planner and website blocking.
