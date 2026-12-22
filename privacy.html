@@ -53,9 +53,10 @@
 
         <h2>7. Weather, search and website icons</h2>
         <ul>
-          <li>For current-location weather, ipwho.is estimates your city from your public IP address and the result is cached locally for 12 hours. Supabase receives forecast coordinates rounded to 0.1 degrees and uses a two-day shared cache backed by Open-Meteo. On cache misses, quotas use a verified anonymous identity or hashed IP address. Quota records expire after one day. When the service is unavailable, forecasts go directly to Open-Meteo. The city picker also sends city searches to Open-Meteo. Forecasts are cached locally for up to an hour.</li>
+          <li>For current-location weather, ipwho.is estimates your city from your public IP address and the result is cached locally for 12 hours. Supabase receives forecast coordinates rounded to 0.1 degrees and uses a two-day shared cache backed by Open-Meteo. On cache misses, quotas use a verified anonymous identity or hashed IP address. Quota records expire after one day. When the service is unavailable, forecasts go directly to Open-Meteo. The city picker also sends city searches to Open-Meteo. Forecasts are cached locally for up to an hour. An expired city or forecast stays on the device for one more day and is used only when a new one cannot be loaded.</li>
           <li>With Google autocomplete enabled, Google receives the partial search text. Submitting a search sends that query to the selected provider: Google, Bing, DuckDuckGo, Brave Search, Yahoo or Ecosia.</li>
           <li>Quick links and blocked or allowed lists load an icon from the website or Google's favicon service using the site's origin. Quick-link suggestions use cached Chrome icons. After you grant optional History permission, Dagvik reads up to 500 recent entries locally to rank suggestions.</li>
+          <li>While focus mode is on, the site names of tabs that were already open are kept in the browser's memory so those tabs are not interrupted. They are never sent and are cleared when focus mode is switched off or the browser closes.</li>
         </ul>
 
         <h2>8. Support and older versions</h2>

@@ -94,13 +94,13 @@
         "Clock and date with time zones and alarms",
         "Google search with suggestions",
         "Quick links",
-        "Tasks with local reminders",
+        "Tasks with local reminders, snooze and recurring tasks",
         "Weather with hourly and 7-day forecast",
         "Timer with several countdowns in one widget",
         "Pomodoro timer",
         "Notes saved as you type",
         "Day planner",
-        "Website blocker for any number of domains and their subdomains",
+        "Website blocker for any number of domains and their subdomains, with an optional schedule",
         "Focus mode with an allow list",
         "Any number of screens and widgets on a 40 px grid",
         "17 built-in backgrounds and your own PNG, JPEG or WebP image",
@@ -152,7 +152,7 @@
         {
           "@type": "Question",
           "name": "Does Dagvik work offline?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast stays on the device and is shown for up to a day when a new one cannot be loaded." }
         },
         {
           "@type": "Question",
@@ -162,12 +162,12 @@
         {
           "@type": "Question",
           "name": "Can Dagvik block distracting websites?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can block any number of domains together with their subdomains. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can block any number of domains together with their subdomains, all the time or only on the days and hours you choose. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off." }
         },
         {
           "@type": "Question",
-          "name": "How do task reminders and alarms work?",
-          "acceptedAnswer": { "@type": "Answer", "text": "At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Clock alarms can be snoozed for 5 minutes. If you allow it, Chrome keeps running in the background after its windows close so alarms and reminders still ring on time." }
+          "name": "How do task reminders, alarms and timers work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Task reminders can be snoozed for 5 minutes, an hour or until tomorrow, and clock alarms for 5 minutes. A timer rings in the open Dagvik tab, or in the same small window when no tab is open. If you allow it, Chrome keeps running in the background after its windows close so alarms, reminders and timers still ring on time." }
         },
         {
           "@type": "Question",
@@ -254,7 +254,7 @@
         <div class="feature-list">
           <article class="feature-row"><span class="feature-number">01</span><div><h3>Start with the essentials</h3><p>Time, search, tasks, weather and quick links are ready on the first screen. Or start from an empty screen and add only what you need.</p></div></article>
           <article class="feature-row"><span class="feature-number">02</span><div><h3>Shape the space around you</h3><p>Create as many screens as you like for home, work or study. Add widgets — even several of the same kind — then move and resize them on a calm 40 px grid.</p></div></article>
-          <article class="feature-row"><span class="feature-number">03</span><div><h3>Protect your attention</h3><p>Focus mode, a Pomodoro timer and a website blocker make room for deep work. Task reminders and clock alarms appear in a small window with a short sound, without system notifications.</p></div></article>
+          <article class="feature-row"><span class="feature-number">03</span><div><h3>Protect your attention</h3><p>Focus mode, a Pomodoro timer and a website blocker make room for deep work. Task reminders, clock alarms and timers appear in a small window with a short sound, without system notifications.</p></div></article>
         </div>
       </section>
 
@@ -265,16 +265,16 @@
             <li><strong>Clock &amp; date</strong><span>Time zones, clean date formats and alarms.</span><b>Free</b></li>
             <li><strong>Google search</strong><span>Search with suggestions, without leaving your workspace.</span><b>Free</b></li>
             <li><strong>Quick links</strong><span>Your everyday places, one click away.</span><b>Free</b></li>
-            <li><strong>Tasks</strong><span>Keep the next few actions visible, with reminders.</span><b>Free</b></li>
+            <li><strong>Tasks</strong><span>Add one in a line. Reminders can repeat, and you can snooze them.</span><b>Free</b></li>
             <li><strong>Weather</strong><span>Conditions now, by the hour and for seven days.</span><b>Free</b></li>
-            <li><strong>Timer</strong><span>Several countdowns in one widget, each with its own name.</span><b>Free</b></li>
+            <li><strong>Timer</strong><span>Several named countdowns that ring even without an open Dagvik tab.</span><b>Free</b></li>
             <li><strong>Notes</strong><span>Keep a short thought close by; saved as you type.</span><b>Free</b></li>
-            <li><strong>Day planner</strong><span>Turn today into a simple plan.</span><b>Free</b></li>
+            <li><strong>Day planner</strong><span>Turn today into a simple plan and move unfinished items to today.</span><b>Free</b></li>
           </ul></div>
           <div class="widget-group"><div class="widget-group-heading"><h3>Focus tools</h3><span>Always one click away</span></div><ul>
             <li><strong>Pomodoro</strong><span>Focus and break cycles without notifications.</span><b>Free</b></li>
             <li><strong>Focus mode</strong><span>Block everything except the sites you allow.</span><b>Free</b></li>
-            <li><strong>Site blocking</strong><span>Block any number of domains and their subdomains.</span><b>Free</b></li>
+            <li><strong>Site blocking</strong><span>Block any number of domains, always or on a schedule.</span><b>Free</b></li>
             <li><strong>Screens</strong><span>Separate layouts and backgrounds for each part of your day.</span><b>Free</b></li>
             <li><strong>Backgrounds</strong><span>17 built-in gradients and photos, or your own PNG, JPEG or WebP image.</span><b>Free</b></li>
           </ul></div>
@@ -293,10 +293,10 @@
           <article class="faq-item"><h3>How do I install Dagvik?</h3><p>Open <a href="https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb">Dagvik in the Chrome Web Store</a> and click Add to Chrome. Then open a new tab, accept the Terms of Service and choose a starting layout.</p></article>
           <article class="faq-item"><h3>Is Dagvik free?</h3><p>Yes. Every widget and tool is free, and there are no limits on screens, widgets, quick links, tasks or blocked sites. Dagvik shows no ads and does not sell personal data.</p></article>
           <article class="faq-item"><h3>Do I need an account?</h3><p>No. There is no registration, email or password. You accept the Terms of Service on the first screen and your workspace opens. Weather and feedback use an anonymous session.</p></article>
-          <article class="faq-item"><h3>Does Dagvik work offline?</h3><p>Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour.</p></article>
+          <article class="faq-item"><h3>Does Dagvik work offline?</h3><p>Yes. Everything is saved in your browser first, so your screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast stays on the device and is shown for up to a day when a new one cannot be loaded.</p></article>
           <article class="faq-item"><h3>Where is my data stored?</h3><p>Your workspace is stored in Chrome on this device, and your own backgrounds stay in the browser. Dagvik does not upload your tasks, notes, links or browsing history. Optional usage analytics are off by default and can be turned on or off in Settings. Details are in the <a href="privacy.html">Privacy Policy</a>.</p></article>
-          <article class="faq-item"><h3>Can Dagvik block distracting websites?</h3><p>Yes. You can block any number of domains together with their subdomains. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off.</p></article>
-          <article class="faq-item"><h3>How do task reminders and alarms work?</h3><p>At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Clock alarms can be snoozed for 5 minutes. If you allow it, Chrome keeps running in the background after its windows close so alarms and reminders still ring on time.</p></article>
+          <article class="faq-item"><h3>Can Dagvik block distracting websites?</h3><p>Yes. You can block any number of domains together with their subdomains, all the time or only on the days and hours you choose. Focus mode hides widgets except Pomodoro and blocks every website except the ones on your allow list until you turn it off.</p></article>
+          <article class="faq-item"><h3>How do task reminders, alarms and timers work?</h3><p>At the chosen time a small window opens at the bottom right of Chrome and plays a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. Task reminders can be snoozed for 5 minutes, an hour or until tomorrow, and clock alarms for 5 minutes. A timer rings in the open Dagvik tab, or in the same small window when no tab is open. If you allow it, Chrome keeps running in the background after its windows close so alarms, reminders and timers still ring on time.</p></article>
           <article class="faq-item"><h3>Can I change the layout?</h3><p>Yes. Add as many widgets as you like, including several of the same kind, each with its own settings. Create as many screens as you need, for example Home and Work, then move and resize widgets on a 40 px grid. Cancel restores the previous layout.</p></article>
           <article class="faq-item"><h3>Which languages and browsers does Dagvik support?</h3><p>The interface is available in 20 languages: English, Chinese (Simplified), Hindi, Spanish, Arabic, French, Bengali, Portuguese (Brazil), Russian, Indonesian, German, Japanese, Marathi, Telugu, Turkish, Tamil, Korean, Vietnamese, Italian and Polish. Dagvik is built for Google Chrome 116 and later.</p></article>
         </div>

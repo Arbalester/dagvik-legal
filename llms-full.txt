@@ -20,17 +20,17 @@ Dagvik turns every new tab into a home for your day. The first screen shows a cl
 - Clock and date: time zones, date formats and alarms. An alarm rings in a small window at the bottom right of Chrome and can be snoozed for 5 minutes.
 - Google search with suggestions.
 - Quick links: everyday sites one click away, with suggestions from local browsing history that never leave the device.
-- Tasks: add, edit, sort and complete tasks, with local reminders.
+- Tasks: add a task in one line in the widget; edit, sort and complete tasks, with local reminders. A completed recurring task returns on the day of its next occurrence.
 - Weather: current conditions, a 3-hour forecast for today and a 7-day forecast, for your approximate location or a city you choose.
-- Timer: several countdowns in one widget, each with its own name, duration and signal.
+- Timer: several countdowns in one widget, each with its own name, duration and signal. A timer rings even when no Dagvik tab is open, while Chrome is running.
 - Notes: saved automatically as you type.
-- Day planner: a simple plan for the day with times and items.
+- Day planner: a simple plan for the day with times and items. Unfinished items of the last 7 days move to today with one button.
 
 ### Focus tools
 
 - Pomodoro: focus and break cycles without notifications.
 - Focus mode: hides widgets except Pomodoro and blocks every website except an allow list until you turn it off.
-- Site blocking: block any number of domains together with their subdomains.
+- Site blocking: block any number of domains together with their subdomains, all the time or on a schedule of weekdays and hours.
 
 ### Layout and look
 
@@ -43,7 +43,7 @@ Dagvik turns every new tab into a home for your day. The first screen shows a cl
 
 ### Reminders and alarms
 
-Task reminders and clock alarms open a small window at the bottom right of Chrome and play a short melody for up to a minute or until you mute it. Dagvik does not use system notifications. If the user allows the optional background permission, Chrome keeps running after its windows close so alarms and reminders ring on time; it can be switched off in Settings.
+Task reminders, clock alarms and timers (when no Dagvik tab is open) open a small window at the bottom right of Chrome and play a short melody for up to a minute or until you mute it. Task reminders can be snoozed for 5 minutes, an hour or until tomorrow. Dagvik does not use system notifications. If the user allows the optional background permission, Chrome keeps running after its windows close so alarms and reminders ring on time; it can be switched off in Settings.
 
 ## Privacy
 
@@ -71,10 +71,10 @@ Yes. Every widget and tool is free, and there are no limits on screens, widgets,
 No. There is no registration, email or password. Weather and feedback use an anonymous session.
 
 ### Does Dagvik work offline?
-Yes. Everything is saved in the browser first, so screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast is kept on the device for an hour.
+Yes. Everything is saved in the browser first, so screens, quick links, tasks, notes, timers and site blocking keep working without a connection. Weather needs the internet; the last forecast stays on the device and is shown for up to a day when a new one cannot be loaded.
 
 ### Can Dagvik block distracting websites?
-Yes. Block any number of domains with their subdomains, or turn on focus mode to block everything except an allow list.
+Yes. Block any number of domains with their subdomains, all the time or on a schedule, or turn on focus mode to block everything except an allow list.
 
 ### Which browsers are supported?
 Dagvik is built for Google Chrome 116 and later.
