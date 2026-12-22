@@ -8,7 +8,7 @@ Privacy Policy: https://dagvik.com/privacy.html
 Terms of Service: https://dagvik.com/terms.html
 Tour video (43 s, no speech): https://dagvik.com/assets/dagvik-trailer.mp4
 Category: Productivity → Workflow & Planning
-Version: 0.1.2. Requires Google Chrome 116 or later.
+Version: 0.1.3. Requires Google Chrome 116 or later.
 Price: free. No ads and no sale of personal data.
 
 ## What Dagvik does

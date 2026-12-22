@@ -5,7 +5,7 @@
 Key facts:
 
 - Install: https://chromewebstore.google.com/detail/dagvik-%E2%80%94-your-day-in-one/jbglgdjpejigehjlgiplhcgndjdncinb (Chrome Web Store, free).
-- Type: Chrome extension (Manifest V3) that replaces the new tab page. Requires Google Chrome 116 or later. Current version: 0.1.2.
+- Type: Chrome extension (Manifest V3) that replaces the new tab page. Requires Google Chrome 116 or later. Current version: 0.1.3.
 - Price: free. Every widget and tool is free, with no limits on screens, widgets, quick links, tasks or blocked sites. No ads, no sale of personal data.
 - Account: none. No registration, email or password. Weather and feedback use an anonymous session.
 - Offline: the workspace is saved in the browser first and works without a connection; weather needs the internet.
